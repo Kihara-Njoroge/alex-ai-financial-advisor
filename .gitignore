@@ -233,4 +233,5 @@ backend/**/.lambda_packaging_tmp/
 
 # But do include the scheduler
 !backend/scheduler/lambda_function.zip
-!frontend/lib
+!frontend/lib*.tfstate*
+*.backup
